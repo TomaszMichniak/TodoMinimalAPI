@@ -1,0 +1,6 @@
+@ToDoMinimalAPI_HostAddress = http://localhost:5100
+
+GET {{ToDoMinimalAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
